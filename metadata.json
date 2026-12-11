@@ -1,0 +1,6 @@
+{
+  "name": "FinSight Financial Analytics",
+  "description": "MBA financial analytics workbench featuring automated dataset auditing, P&L performance, ratio formulas, interactive charts, OLS forecasting, boardroom exports, and grounded AI financial analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
